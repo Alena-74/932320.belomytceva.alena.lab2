@@ -1,0 +1,34 @@
+.contain{
+    display: flex;
+    width: 100%;
+}
+
+.column{
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+}
+
+.list1{
+    background-color: bisque;
+}
+
+.list2{
+    flex: 1;
+    background-color: aqua;
+}
+
+.text{
+    flex: 1;
+    background-color: darkgrey;
+}
+
+footer{
+    margin: 0;
+    width: 100%;
+    height: 50px;
+    position: fixed;
+    background-color: limegreen;
+    bottom: 0;
+    left: 0;
+}

@@ -1,0 +1,47 @@
+div{
+    width: 150px;
+    height: 90px;
+    color: white;
+}
+
+.static{
+    background-color: blueviolet;
+    position: static;
+}
+
+.relative{
+    background-color: darkred;
+    position: relative;
+}
+
+.relative2{
+    background-color: peru;
+    left: 50px;
+    top: -50px;
+}
+
+.relative3{
+    width: 600px;
+    height: 420px;
+    background-color: indianred;
+    position: relative;
+    z-index: 1;
+}
+
+.relative-child{
+    width: 280px;
+    height: 240px;
+    position: absolute;
+    background-color: indigo;
+    right: 0;
+    bottom: 80px;
+}
+
+.fixed{
+    max-width: 150px;
+    max-height: 120px;
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    background-color: green;
+}

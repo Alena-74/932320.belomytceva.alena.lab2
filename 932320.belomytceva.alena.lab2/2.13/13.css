@@ -1,0 +1,48 @@
+.container {
+  display: flex;
+  background-color: aqua;
+  border: 2px solid black;
+}
+
+p {
+  margin: 0;
+}
+
+.list1{
+  width: 20%;
+  height: 100%;
+  background-color: bisque;
+}
+
+.list2 {
+  display: flex;
+  flex-direction: row-reverse;
+}
+
+img {
+  width: 500px;
+  height: 500px;
+}
+
+.text {
+  flex: 1;
+  background-color: darkgrey;
+  height: 100%;
+}
+
+@media screen and (max-width: 1000px) {
+  .list1 {
+    width: 28%;
+  }
+  .list2 {
+    display: block;
+  }
+  .list2 p {
+    float: left;
+  }
+  img {
+    width: 50%;
+    height: 10%;
+    float: right;
+  }
+}
